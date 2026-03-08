@@ -1,0 +1,12 @@
+# Local artifacts
+/downloads/
+state*.json
+login.json
+submit_*.json
+index.js
+echo_fmt_*.txt
+gtkwave_trace.vcd
+
+# Python caches
+__pycache__/
+*.pyc
